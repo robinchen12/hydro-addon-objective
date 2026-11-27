@@ -1,0 +1,9 @@
+{
+    "name": "objective",
+    "version": "0.2.0",
+    "description": "客观题增强：选项卡片化 + 选中高亮 + 字号放大；交卷前提示未作答；开始作答后倒计时、到点自动交卷。0.2.0：修「递交」按钮文字偏下不居中（主题 .button 是固定 height 35 + line-height 33 来居中的，之前只加 10px 上下 padding，内容区只剩 13px 而 line-height 仍 33px，文字就往下溢；改为 height:auto + line-height 1.5 + 上下内边距自洽）；倒计时从右下角挪到右上角（顶栏是 fixed 高 45px，所以 top:58px 让开它，并把 bottom 复位为 auto）。",
+    "main": "index.ts",
+    "author": "Lingma",
+    "license": "AGPL-3.0",
+    "keywords": ["hydrooj", "addon", "objective", "quiz"]
+}
